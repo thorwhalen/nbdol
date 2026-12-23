@@ -475,16 +475,14 @@ def _get_default_templates() -> CellTemplates:
         yield markdown_cell("### Data Parameters")
 
         # Data parameters cell
-        params_lines = []
-        if ext := meta.get("ext"):
-            params_lines.append(f"ext = {repr(ext)}")
+        ext = meta.get("ext") or None
+        params_lines = [f"ext = {ext!r}"]  # always there: the load cell reads it
         if src := meta.get("src"):
             params_lines.append(f"src = {repr(src)}")
         if target := meta.get("target_filename"):
             params_lines.append(f"target_filename = {repr(target)}")
 
-        if params_lines:
-            yield code_cell("\n".join(params_lines))
+        yield code_cell("\n".join(params_lines))
 
         # Install and import cell
         yield markdown_cell("### Install and Import")
