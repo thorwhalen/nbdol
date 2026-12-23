@@ -1,0 +1,24 @@
+nbdol.base
+==========
+
+.. automodule:: nbdol.base
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      code_cell
+      create_notebook
+      markdown_cell
+      notebook_from_metadata
+      populate_notebook
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      CellTemplates
+      Notebook
+      NotebookStore
+   

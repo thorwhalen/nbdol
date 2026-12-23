@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-23T20:23:28Z",
+  "package": {
+    "name": "nbdol",
+    "version": "0.0.3",
+    "display_name": "nbdol",
+    "source": "pyproject.toml"
+  },
+  "git": {
+    "available": true,
+    "commit": "edee6818a9663310e003af18adbef24b8a088f32",
+    "short_commit": "edee681",
+    "branch": "main",
+    "tags": [
+      "0.0.3"
+    ],
+    "dirty": false,
+    "remote_url": "https://github.com/thorwhalen/nbdol",
+    "commit_url": "https://github.com/thorwhalen/nbdol/commit/edee6818a9663310e003af18adbef24b8a088f32",
+    "error": null
+  },
+  "ci": {
+    "provider": "github",
+    "repository": "thorwhalen/nbdol",
+    "sha": "7eebe4ce42369fcc0abdc66cf0190de142e8bf3f",
+    "sha_in_history": true,
+    "ref": "refs/heads/main",
+    "ref_name": "main",
+    "run_id": "51429597230",
+    "run_url": "https://github.com/thorwhalen/nbdol/actions/runs/51429597230",
+    "server_url": "https://github.com"
+  },
+  "tools": {
+    "epythet": "0.2.32",
+    "sphinx": "9.1.1",
+    "docutils": "0.22.4",
+    "python": "3.12.16"
+  },
+  "config": {
+    "theme": "auto",
+    "html_theme": "sphinxawesome_theme",
+    "accent": "#933527",
+    "mode": "auto",
+    "api_generator": "autosummary",
+    "ignore": [
+      "tests/",
+      "scrap/",
+      "examples/"
+    ],
+    "agent_outputs": true,
+    "aggregates": [
+      "md"
+    ],
+    "ai_artifacts": true,
+    "provenance": true,
+    "docs_dir": "docsrc"
+  },
+  "site": {
+    "modules_documented": 5,
+    "objects_documented": 41
+  },
+  "pypi": {
+    "checked": true,
+    "latest": "0.0.3",
+    "relation": "same",
+    "error": null
+  },
+  "reproduce": "git clone https://github.com/thorwhalen/nbdol && cd nbdol\ngit checkout edee6818a9663310e003af18adbef24b8a088f32\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "warnings": [],
+  "alignment": {
+    "aligned": true,
+    "notes": []
+  }
+}

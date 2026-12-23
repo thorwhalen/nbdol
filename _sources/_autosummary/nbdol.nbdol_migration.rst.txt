@@ -1,0 +1,15 @@
+nbdol.nbdol\_migration
+======================
+
+.. automodule:: nbdol.nbdol_migration
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      add_section_to_existing_notebooks
+      create_custom_analysis_notebook
+      create_notebook
+      generate_notebooks_from_cosmodata
+   

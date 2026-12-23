@@ -1,0 +1,15 @@
+# nbdol
+
+> Parametrized notebook manipulations
+
+## Pages in this subsection
+
+- [nbdol](nbdol.html.md): Notebook Data Object Layer - Pythonic interface for Jupyter notebook manipulation.
+- [nbdol.base](nbdol.base.html.md): Base classes for notebook manipulation using built-in protocols.
+- [nbdol.nbdol_migration](nbdol.nbdol_migration.html.md): Example of migrating from old notebook_gen.py to nbdol.
+- [nbdol.tools](nbdol.tools.html.md): Utility helpers built on top of nbdol primitives.
+- [nbdol.util](nbdol.util.html.md): Utility functions for notebook generation and manipulation.
+
+## Optional
+
+- [Top-level llms.txt](../llms.txt): Complete documentation index.

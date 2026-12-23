@@ -1,4 +1,0 @@
-nbdol
-=====
-.. automodule:: nbdol
-   :members:

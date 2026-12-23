@@ -1,0 +1,22 @@
+# nbdol
+
+> Parametrized notebook manipulations
+
+## Pages
+
+- [nbdol - Notebook Data Object Layer](index.html.md): Pythonic interface for Jupyter notebook manipulation using standard Python protocols (Mapping, Seque...
+- [API reference](api.html.md): | nbdol | Notebook Data Object Layer - Pythonic interface for Jupyter notebook manipulation. |
+- [nbdol](_autosummary/nbdol.html.md): Notebook Data Object Layer - Pythonic interface for Jupyter notebook manipulation.
+- [nbdol.base](_autosummary/nbdol.base.html.md): Base classes for notebook manipulation using built-in protocols.
+- [nbdol.nbdol_migration](_autosummary/nbdol.nbdol_migration.html.md): Example of migrating from old notebook_gen.py to nbdol.
+- [nbdol.tools](_autosummary/nbdol.tools.html.md): Utility helpers built on top of nbdol primitives.
+- [nbdol.util](_autosummary/nbdol.util.html.md): Utility functions for notebook generation and manipulation.
+- [About this build](about-this-build.html.md): This documentation was built on 2026-12-23 20:23 UTC from commit edee681 on branch main, for nbdol 0...
+
+## Optional
+
+- [nbdol.md](nbdol.md): Complete documentation in a single file.
+
+## Build
+
+- [build_info.json](build_info.json): build provenance (commit, version, tool versions, whether the docs match the package)

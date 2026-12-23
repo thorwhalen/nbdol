@@ -1,0 +1,33 @@
+﻿nbdol
+=====
+
+.. automodule:: nbdol
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      notebook_from_metadata
+      populate_notebook
+      markdown_cell
+      code_cell
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      Notebook
+      NotebookStore
+      CellTemplates
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   base
+   nbdol_migration
+   tools
+   util
