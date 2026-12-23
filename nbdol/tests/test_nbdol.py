@@ -3,12 +3,21 @@
 Run with: pytest nbdol/tests/
 """
 
+from functools import partial
+
 import pytest
 import tempfile
 from pathlib import Path
 import nbformat
 
-from nbdol.base import Notebook, NotebookStore, CellTemplates, markdown_cell, code_cell
+from nbdol.base import (
+    CellTemplates,
+    Notebook,
+    NotebookStore,
+    code_cell,
+    markdown_cell,
+    populate_notebook,
+)
 
 
 class TestNotebook:
@@ -296,6 +305,34 @@ class TestUtilFunctions:
 
         assert cell['cell_type'] == 'code'
         assert cell['source'] == "x = 42"
+
+
+@pytest.mark.parametrize(
+    "metadata, ext", [({}, None), ({"ext": ""}, None), ({"ext": ".csv"}, ".csv")]
+)
+def test_load_cell_runs_after_the_parameters_cell(metadata, ext):
+    """The default load cell reads ``ext``, so the parameters cell always sets it."""
+    from types import SimpleNamespace
+
+    metadata = {"src": "http://example.com/data", "target_filename": "data", **metadata}
+    codes = [
+        cell["source"]
+        for cell in populate_notebook(metadata)
+        if cell["cell_type"] == "code"
+    ]
+    (parameters,) = (code for code in codes if code.startswith("ext = "))
+    (load,) = (code for code in codes if "acquire_data" in code)
+
+    def get_table(*args, ext=None):
+        return ext
+
+    namespace = {
+        "partial": partial,
+        "tabled": SimpleNamespace(get_table=get_table),
+        "cosmodata": SimpleNamespace(acquire_data=lambda *_, getter: getter()),
+    }
+    exec(f"{parameters}\n{load}", namespace)
+    assert namespace["data"] == namespace["ext"] == ext
 
 
 if __name__ == '__main__':
